@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: jawabdeh-bot
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r bot/requirements.txt
+    startCommand: uvicorn bot.whatsapp:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /
+    envVars:
+      - key: WHATSAPP_TOKEN
+        sync: false
+      - key: WHATSAPP_PHONE_NUMBER_ID
+        sync: false
+      - key: WHATSAPP_VERIFY_TOKEN
+        sync: false
+      - key: WHATSAPP_APP_SECRET
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: JAWABDEH_SALT
+        generateValue: true

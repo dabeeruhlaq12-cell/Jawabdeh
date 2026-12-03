@@ -1,0 +1,50 @@
+{"id": 1, "text": "उज्जैन में हमारी गली की नाली 5 दिन से जाम है", "city": "ujjain", "problem": "drain", "emergency": false, "tag": "hindi"}
+{"id": 2, "text": "indore me light nahi aa rahi 2 din se", "city": "indore", "problem": "power", "emergency": false, "tag": "hinglish"}
+{"id": 3, "text": "Pothole near Rajwada in Indore, scooter fell yesterday", "city": "indore", "problem": "road", "emergency": false, "tag": "english"}
+{"id": 4, "text": "bhopal kolar road pe bada gaddha hai", "city": "bhopal", "problem": "road", "emergency": false, "tag": "hinglish"}
+{"id": 5, "text": "हमारे मोहल्ले में 3 दिन से कचरा गाड़ी नहीं आई जबलपुर", "city": "jabalpur", "problem": "garbage", "emergency": false, "tag": "hindi"}
+{"id": 6, "text": "gali ki street light band hai ujjain freeganj", "city": "ujjain", "problem": "streetlight", "emergency": false, "tag": "hinglish"}
+{"id": 7, "text": "नल में गंदा पानी आ रहा है बदबू भी है लखनऊ", "city": "lucknow", "problem": "water", "emergency": false, "tag": "hindi"}
+{"id": 8, "text": "jaipur mein sadak par saand ghoom rahe hain bacchon ko khatra", "city": "jaipur", "problem": "stray", "emergency": false, "tag": "hinglish"}
+{"id": 9, "text": "neighbour ne footpath pe deewar bana di nagpur", "city": "nagpur", "problem": "encroachment", "emergency": false, "tag": "hinglish"}
+{"id": 10, "text": "Loud DJ at 1am every night in Surat, can't sleep", "city": "surat", "problem": "noise", "emergency": false, "tag": "english"}
+{"id": 11, "text": "राशन कार्ड होने के बावजूद कोटेदार राशन नहीं दे रहा पटना", "city": "patna", "problem": "ration", "emergency": false, "tag": "hindi"}
+{"id": 12, "text": "PF withdrawal stuck for 3 months, I live in Kanpur", "city": "kanpur", "problem": "central", "emergency": false, "tag": "english"}
+{"id": 13, "text": "aag lag gayi hai dukaan mein jaldi madad chahiye varanasi", "city": "varanasi", "problem": "safety", "emergency": true, "tag": "emergency"}
+{"id": 14, "text": "koi ladki ka peecha kar raha hai roz college ke bahar dehradun", "city": "dehradun", "problem": "safety", "emergency": false, "tag": "hinglish"}
+{"id": 15, "text": "transformer jal gaya hai pura mohalla andhere mein hai raipur", "city": "raipur", "problem": "power", "emergency": false, "tag": "hinglish"}
+{"id": 16, "text": "बारिश के बाद पूरी सड़क पर पानी भर गया है निकल नहीं रहा इंदौर", "city": "indore", "problem": "drain", "emergency": false, "tag": "hindi"}
+{"id": 17, "text": "sewer ka chamber overflow ho raha hai ghar ke saamne agra", "city": "agra", "problem": "drain", "emergency": false, "tag": "hinglish"}
+{"id": 18, "text": "Water supply only 20 minutes a day in our colony, Rajkot", "city": "rajkot", "problem": "water", "emergency": false, "tag": "english"}
+{"id": 19, "text": "बिजली का बिल 12000 आया है जबकि हर महीने 800 आता है उज्जैन", "city": "ujjain", "problem": "power", "emergency": false, "tag": "hindi"}
+{"id": 20, "text": "kutton ne bacche ko kaat liya gali mein ludhiana", "city": "ludhiana", "problem": "stray", "emergency": false, "tag": "hinglish"}
+{"id": 21, "text": "railway station pe ticket counter wala zyada paise le raha tha vadodara", "city": "vadodara", "problem": "central", "emergency": false, "tag": "hinglish"}
+{"id": 22, "text": "Someone is threatening to kill my brother right now outside our house in Ranchi", "city": "ranchi", "problem": "safety", "emergency": true, "tag": "emergency"}
+{"id": 23, "text": "pension 4 mahine se nahi aayi vidhwa pension jodhpur", "city": "jodhpur", "problem": "ration", "emergency": false, "tag": "hinglish"}
+{"id": 24, "text": "Garbage dumped in empty plot next to school, Mysore", "city": "mysuru", "problem": "garbage", "emergency": false, "tag": "english"}
+{"id": 25, "text": "banaras mein ghat ke paas khambe ki batti 1 hafte se band", "city": "varanasi", "problem": "streetlight", "emergency": false, "tag": "hinglish"}
+{"id": 26, "text": "Illegal shop built on the drain in Chandigarh sector 22", "city": "chandigarh", "problem": "encroachment", "emergency": false, "tag": "english"}
+{"id": 27, "text": "पाइपलाइन फूट गई है सुबह से पानी बह रहा है भोपाल", "city": "bhopal", "problem": "water", "emergency": false, "tag": "hindi"}
+{"id": 28, "text": "online fraud hua 15000 kat gaye account se lucknow", "city": "lucknow", "problem": "safety", "emergency": false, "tag": "hinglish"}
+{"id": 29, "text": "factory ka kaala dhuan pure din nikalta hai ludhiana", "city": "ludhiana", "problem": "noise", "emergency": false, "tag": "hinglish"}
+{"id": 30, "text": "Road dug up for pipeline 2 months ago and never repaired, Kochi", "city": "kochi", "problem": "road", "emergency": false, "tag": "english"}
+{"id": 31, "text": "मेरे घर में 6 घंटे से बिजली नहीं है गुवाहाटी", "city": "guwahati", "problem": "power", "emergency": false, "tag": "hindi"}
+{"id": 32, "text": "ujjain mahakal ke paas gutter khula pada hai koi gir jayega", "city": "ujjain", "problem": "drain", "emergency": false, "tag": "hinglish"}
+{"id": 33, "text": "passport verification 2 mahine se pending hai nashik", "city": "nashik", "problem": "central", "emergency": false, "tag": "hinglish"}
+{"id": 34, "text": "No garbage pickup for a week in Bhubaneswar Saheed Nagar", "city": "bhubaneswar", "problem": "garbage", "emergency": false, "tag": "english"}
+{"id": 35, "text": "ये सड़क पर पड़ा मरा हुआ जानवर कोई नहीं उठा रहा मदुरै", "city": "madurai", "problem": "garbage", "emergency": false, "tag": "hindi-hard"}
+{"id": 36, "text": "bhai nali ka paani ghar me ghus raha hai kya karu", "city": null, "problem": "drain", "emergency": false, "tag": "no-city"}
+{"id": 37, "text": "light nahi hai", "city": null, "problem": "power", "emergency": false, "tag": "no-city"}
+{"id": 38, "text": "Vizag beach road streetlights off since Diwali", "city": "visakhapatnam", "problem": "streetlight", "emergency": false, "tag": "english"}
+{"id": 39, "text": "baroda me ration dukaan band rehti hai hamesha", "city": "vadodara", "problem": "ration", "emergency": false, "tag": "hinglish"}
+{"id": 40, "text": "ped gir gaya hai road pe raasta band udaipur", "city": "udaipur", "problem": "road", "emergency": false, "tag": "hinglish-hard"}
+{"id": 41, "text": "Accident on the highway near Vijayawada, man bleeding", "city": "vijayawada", "problem": "safety", "emergency": true, "tag": "emergency"}
+{"id": 42, "text": "मंदिर का लाउडस्पीकर रात 11 बजे के बाद भी बजता है जयपुर", "city": "jaipur", "problem": "noise", "emergency": false, "tag": "hindi"}
+{"id": 43, "text": "trivandrum water bill wrong meter reading", "city": "thiruvananthapuram", "problem": "water", "emergency": false, "tag": "english-hard"}
+{"id": 44, "text": "bandar ghar mein ghus ke saaman le jaate hain dehradun", "city": "dehradun", "problem": "stray", "emergency": false, "tag": "hinglish"}
+{"id": 45, "text": "उज्जेन मे सडक टुटी हे", "city": "ujjain", "problem": "road", "emergency": false, "tag": "typos"}
+{"id": 46, "text": "indor mai kachra wala nhi aaya", "city": "indore", "problem": "garbage", "emergency": false, "tag": "typos"}
+{"id": 47, "text": "Gas cylinder subsidy not credited for 6 months Raipur", "city": "raipur", "problem": "central", "emergency": false, "tag": "english-hard"}
+{"id": 48, "text": "humari colony mein construction ka malba sadak par daal diya hai surat", "city": "surat", "problem": "encroachment", "emergency": false, "tag": "hinglish-hard"}
+{"id": 49, "text": "पड़ोसी ने सरकारी ज़मीन पर कब्ज़ा कर लिया राजकोट", "city": "rajkot", "problem": "encroachment", "emergency": false, "tag": "hindi"}
+{"id": 50, "text": "Water logging under the railway bridge every monsoon, Patna", "city": "patna", "problem": "drain", "emergency": false, "tag": "english-hard"}
