@@ -15,6 +15,10 @@ An open dataset and a tiny app for Indian cities. Pick your city, pick the probl
 
 Built for NGOs and community workers: works in Hindi and English, the complaint draft can be copied or sent straight to WhatsApp, and "Share this guide" copies a short summary for a WhatsApp group.
 
+## On WhatsApp
+
+People can also just message the problem in their own words, in Hindi, Hinglish or English ("indore me nali 5 din se jam hai"), and get the same answer on WhatsApp. Claude understands the message, but every number and portal in the reply comes from this dataset. Setup and the 50-question eval are in [bot/README.md](bot/README.md).
+
 ## Why not just "find your MP"?
 
 That already exists (PRS, MyNeta). And most daily problems are not an MP's or MLA's job. A pothole on a city road belongs to the municipal engineering department, and the fastest fix is a complaint to them with a reference number. Representatives are the escalation step, not the first stop.
